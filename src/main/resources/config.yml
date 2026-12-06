@@ -1,0 +1,32 @@
+# Настройки DailyKitDemo
+daily:
+  cooldown-hours: 24
+  items:
+    - "COOKED_BEEF:8"
+    - "IRON_INGOT:4"
+    - "EXPERIENCE_BOTTLE:6"
+
+kits:
+  starter:
+    cooldown-hours: 12
+    items:
+      - "STONE_SWORD:1"
+      - "STONE_PICKAXE:1"
+      - "BREAD:16"
+      - "TORCH:16"
+  builder:
+    cooldown-hours: 24
+    items:
+      - "OAK_LOG:32"
+      - "STONE_BRICKS:64"
+      - "GLASS:32"
+
+messages:
+  prefix: "&6[DailyKit] &r"
+  only-players: "&cКоманда доступна только игрокам."
+  no-permission: "&cУ вас нет прав на эту команду."
+  daily-received: "&aВы получили ежедневную награду!"
+  kit-received: "&aВы получили набор &e{kit}&a!"
+  kit-not-found: "&cНабор &e{kit}&c не найден. Доступные: {list}"
+  cooldown: "&eПодождите ещё &c{time}&e перед повторным получением."
+  reloaded: "&aКонфигурация плагина перезагружена."

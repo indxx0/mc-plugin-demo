@@ -1,0 +1,25 @@
+name: DailyKitDemo
+version: '1.0.0'
+main: dev.portfolio.dailykit.DailyKitPlugin
+api-version: '1.21'
+description: Демо-плагин ежедневных наград и наборов для Paper 1.21.x
+commands:
+  daily:
+    description: Получить ежедневную награду
+    usage: /daily
+    permission: dailykit.daily
+  kit:
+    description: Получить стартовый набор
+    usage: /kit [название]
+    permission: dailykit.kit
+  dailykit:
+    description: Перезагрузить конфиг плагина
+    usage: /dailykit reload
+    permission: dailykit.admin
+permissions:
+  dailykit.daily:
+    default: true
+  dailykit.kit:
+    default: true
+  dailykit.admin:
+    default: op
